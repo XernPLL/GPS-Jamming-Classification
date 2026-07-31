@@ -1,0 +1,13 @@
+{
+  "class_names": [
+    "DME",
+    "narrowband",
+    "no jamming",
+    "single AM",
+    "single chirp",
+    "single FM"
+  ],
+  "feature_dim": 17,
+  "train_samples": 6000,
+  "test_samples": 1500
+}

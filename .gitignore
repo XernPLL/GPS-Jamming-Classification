@@ -1,0 +1,58 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Experiment tracking and local logs
+wandb/
+*.log
+
+# Dataset and raw data (external)
+data/
+dataset/
+**/*.mat
+
+# Derived feature matrices (regenerate locally)
+artifacts/X_train.npy
+artifacts/X_test.npy
+artifacts/y_train.npy
+artifacts/y_test.npy
+
+# Non-public or local-only working content
+old/
+_local_archive/
+uwagi/
+article/
+PAPER_BLUEPRINT.md
+plan.md
+
+# Reviewer/private revision content
+artifacts/reviewer_revision/
+artifacts/run_records/
+artifacts/run_registry.jsonl
+
+# Timestamped duplicate artifacts
+artifacts/*_20*.json
+artifacts/*_20*.csv
+
+# Local benchmark exports
+artifacts/benchmark/*.tmp
+
+# Office/PDF temporary exports
+*.docx
+*.tmp
+~$*.docx

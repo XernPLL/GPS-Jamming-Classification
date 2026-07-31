@@ -1,0 +1,9 @@
+name,value
+mode,raw_iq
+xb_shape,"(32, 2, 16368)"
+yb_shape,"(32,)"
+xb_dtype,torch.float32
+yb_dtype,torch.int64
+xb_min,-4.49618673324585
+xb_max,13.182680130004883
+logits_shape,"(32, 6)"

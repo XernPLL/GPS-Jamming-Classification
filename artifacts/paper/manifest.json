@@ -1,0 +1,99 @@
+{
+  "created_utc": "2026-07-31T08:18:51.393435+00:00",
+  "python": "3.10.12",
+  "numpy": "1.26.4",
+  "torch": "2.5.1+cu118",
+  "scikit_learn": "1.6.1",
+  "artifacts": [
+    {
+      "name": "baseline_results.json",
+      "role": "Canonical baseline metrics used in the paper",
+      "source_run": "baselines_20260611_094121_213470",
+      "source_checkpoint": null,
+      "sha256": "03cc6be743120994983166cf4e042d8a1c02f2c6d4639ad9b02928208f4789cd",
+      "size_bytes": 7849,
+      "canonical": true
+    },
+    {
+      "name": "cnn_raw_results.json",
+      "role": "Canonical 1D-CNN (raw IQ) metrics used in the paper",
+      "source_run": "raw_20260611_101957_290427",
+      "source_checkpoint": "artifacts/cnn_raw.pth",
+      "sha256": "4c097b58cf0302bdf43ecbc3336080457c298406b47240700c6bcc4b8b596bbf",
+      "size_bytes": 6170,
+      "canonical": true
+    },
+    {
+      "name": "cnn_spectrogram_results.json",
+      "role": "Canonical 2D-CNN (spectrogram) metrics used in the paper",
+      "source_run": "spectrogram_20260611_101455_352570",
+      "source_checkpoint": "artifacts/cnn_spectrogram.pth",
+      "sha256": "285f9561665776fb368bcb6367c87374949a2011e0147a95f77f396e3dfe8f95",
+      "size_bytes": 6122,
+      "canonical": true
+    },
+    {
+      "name": "common_cpu_benchmark.csv",
+      "role": "Common-CPU benchmark table (model-only timing)",
+      "source_run": "cpu_benchmark_reference",
+      "source_checkpoint": null,
+      "sha256": "edbb748126584ee3fb648cc0c4fe5f106a13a5afd62e7c18f77e2af6b6605bcf",
+      "size_bytes": 1691,
+      "canonical": true
+    },
+    {
+      "name": "common_cpu_benchmark.json",
+      "role": "Common-CPU benchmark metadata and per-model timing distribution",
+      "source_run": "cpu_benchmark_reference",
+      "source_checkpoint": null,
+      "sha256": "6ddeccaaa8363191182db91f8cd59ee9d56c42b21b1041ab70cb4d19d2da7de0",
+      "size_bytes": 5127,
+      "canonical": true
+    },
+    {
+      "name": "paper_summary_table.csv",
+      "role": "Summary table aligned with manuscript values",
+      "source_run": "paper_export",
+      "source_checkpoint": null,
+      "sha256": "00a829b0d739d261905fa57f078f608c1ec70cbb9638050e728bcd8ec01f8ef0",
+      "size_bytes": 782,
+      "canonical": true
+    },
+    {
+      "name": "paper_per_class_metrics.csv",
+      "role": "Per-class metrics used for confusion-matrix analysis",
+      "source_run": "paper_export",
+      "source_checkpoint": null,
+      "sha256": "63483dc8a6cb7bfd1672da4ecd0882856fd5b58eee7eab66191010dcec9fff40",
+      "size_bytes": 666,
+      "canonical": true
+    },
+    {
+      "name": "paper_representation_ablation.csv",
+      "role": "Representation-level ablation table",
+      "source_run": "paper_export",
+      "source_checkpoint": null,
+      "sha256": "6c8a13283845944141751ad71b9d38a2301aaf84f427fc6b1e1454cc3590e9c8",
+      "size_bytes": 113,
+      "canonical": true
+    },
+    {
+      "name": "confusion_matrices/cnn_raw_confusion_matrix.png",
+      "role": "Confusion matrix for canonical 1D-CNN",
+      "source_run": "raw_20260611_101957_290427",
+      "source_checkpoint": "artifacts/cnn_raw.pth",
+      "sha256": "d1ca2af8b08093d0d555b3818ba17d867b82ea6cba5cdf7bd0ada6b6d3145b3f",
+      "size_bytes": 99133,
+      "canonical": true
+    },
+    {
+      "name": "confusion_matrices/cnn_spectrogram_confusion_matrix.png",
+      "role": "Confusion matrix for canonical 2D-CNN",
+      "source_run": "spectrogram_20260611_101455_352570",
+      "source_checkpoint": "artifacts/cnn_spectrogram.pth",
+      "sha256": "8b4b2522383a680e7a820ce095d667348be08e68fe8b15473be32ed569424e61",
+      "size_bytes": 100795,
+      "canonical": true
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+[
+  {
+    "model": "RandomForest",
+    "input": "handcrafted",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "params": "-",
+    "inference_time_ms": 0.023653512000843573,
+    "confusion_matrix": [
+      [
+        250,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        250,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        250,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        250,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        250,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        250
+      ]
+    ],
+    "classification_report": {
+      "DME": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "narrowband": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "no jamming": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single AM": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single chirp": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single FM": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1500.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1500.0
+      }
+    }
+  },
+  {
+    "model": "SVM",
+    "input": "handcrafted",
+    "accuracy": 0.962,
+    "macro_f1": 0.9615983125465836,
+    "macro_precision": 0.9682224127924602,
+    "macro_recall": 0.9620000000000001,
+    "params": "-",
+    "inference_time_ms": 0.026699112666392466,
+    "confusion_matrix": [
+      [
+        250,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        197,
+        0,
+        0,
+        53,
+        0
+      ],
+      [
+        0,
+        0,
+        250,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        250,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        250,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        246
+      ]
+    ],
+    "classification_report": {
+      "DME": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "narrowband": {
+        "precision": 1.0,
+        "recall": 0.788,
+        "f1-score": 0.8814317673378076,
+        "support": 250.0
+      },
+      "no jamming": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single AM": {
+        "precision": 0.984251968503937,
+        "recall": 1.0,
+        "f1-score": 0.9920634920634921,
+        "support": 250.0
+      },
+      "single chirp": {
+        "precision": 0.8250825082508251,
+        "recall": 1.0,
+        "f1-score": 0.9041591320072333,
+        "support": 250.0
+      },
+      "single FM": {
+        "precision": 1.0,
+        "recall": 0.984,
+        "f1-score": 0.9919354838709677,
+        "support": 250.0
+      },
+      "accuracy": 0.962,
+      "macro avg": {
+        "precision": 0.9682224127924602,
+        "recall": 0.9620000000000001,
+        "f1-score": 0.9615983125465836,
+        "support": 1500.0
+      },
+      "weighted avg": {
+        "precision": 0.9682224127924604,
+        "recall": 0.962,
+        "f1-score": 0.9615983125465835,
+        "support": 1500.0
+      }
+    }
+  },
+  {
+    "model": "LogisticRegression",
+    "input": "handcrafted",
+    "accuracy": 0.9993333333333333,
+    "macro_f1": 0.999333330666656,
+    "macro_precision": 0.99933598937583,
+    "macro_recall": 0.9993333333333334,
+    "params": 108,
+    "inference_time_ms": 0.0002959786676607716,
+    "confusion_matrix": [
+      [
+        250,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        250,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        250,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        250,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        250,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        249
+      ]
+    ],
+    "classification_report": {
+      "DME": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "narrowband": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "no jamming": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single AM": {
+        "precision": 0.9960159362549801,
+        "recall": 1.0,
+        "f1-score": 0.998003992015968,
+        "support": 250.0
+      },
+      "single chirp": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single FM": {
+        "precision": 1.0,
+        "recall": 0.996,
+        "f1-score": 0.9979959919839679,
+        "support": 250.0
+      },
+      "accuracy": 0.9993333333333333,
+      "macro avg": {
+        "precision": 0.99933598937583,
+        "recall": 0.9993333333333334,
+        "f1-score": 0.999333330666656,
+        "support": 1500.0
+      },
+      "weighted avg": {
+        "precision": 0.99933598937583,
+        "recall": 0.9993333333333333,
+        "f1-score": 0.9993333306666559,
+        "support": 1500.0
+      }
+    }
+  },
+  {
+    "model": "MLP",
+    "input": "handcrafted",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "params": 10950,
+    "inference_time_ms": 0.0006740453342596691,
+    "confusion_matrix": [
+      [
+        250,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        250,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        250,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        250,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        250,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        250
+      ]
+    ],
+    "classification_report": {
+      "DME": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "narrowband": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "no jamming": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single AM": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single chirp": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "single FM": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 250.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1500.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1500.0
+      }
+    }
+  }
+]

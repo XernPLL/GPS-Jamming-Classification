@@ -1,0 +1,4 @@
+input,accuracy,macro_f1
+handcrafted,1.0,1.0
+raw IQ,0.998,0.9979999279974079
+spectrogram,0.994,0.9939879358551017

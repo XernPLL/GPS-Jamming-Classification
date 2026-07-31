@@ -1,0 +1,13 @@
+split,class,count
+Testing,DME,250
+Testing,NB,250
+Testing,NoJam,250
+Testing,SingleAM,250
+Testing,SingleChirp,250
+Testing,SingleFM,250
+Training,DME,1000
+Training,NB,1000
+Training,NoJam,1000
+Training,SingleAM,1000
+Training,SingleChirp,1000
+Training,SingleFM,1000

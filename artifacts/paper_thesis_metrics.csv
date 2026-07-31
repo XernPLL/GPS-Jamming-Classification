@@ -1,0 +1,2 @@
+thesis,handcrafted_model,deep_model,f1_gap_deep_minus_handcrafted,acc_gap_deep_minus_handcrafted,latency_ratio_deep_over_handcrafted,size_ratio_deep_over_handcrafted
+best_handcrafted_vs_best_deep,RandomForest,1D-CNN,-0.0020000720025921126,-0.0020000000000000018,2.896732453179591,0.11080416417130698

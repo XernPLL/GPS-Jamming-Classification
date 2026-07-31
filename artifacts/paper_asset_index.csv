@@ -1,0 +1,7 @@
+section,file,required,exists
+Dataset,dataset_split_summary.csv,True,True
+Dataset,dataset_overview.csv,True,True
+Results,baseline_results.json,True,True
+Results,cnn_raw_results.json,True,True
+Results,cnn_spectrogram_results.json,True,True
+Ablation,paper_representation_ablation.csv,False,True

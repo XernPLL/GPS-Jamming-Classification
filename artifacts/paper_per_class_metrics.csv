@@ -1,0 +1,13 @@
+model,input,class,precision,recall,f1
+1D-CNN,raw IQ,DME,1.0,1.0,1.0
+1D-CNN,raw IQ,narrowband,1.0,1.0,1.0
+1D-CNN,raw IQ,no jamming,1.0,1.0,1.0
+1D-CNN,raw IQ,single AM,0.9881422924901185,1.0,0.9940357852882704
+1D-CNN,raw IQ,single FM,1.0,0.988,0.993963782696177
+1D-CNN,raw IQ,single chirp,1.0,1.0,1.0
+2D-CNN,spectrogram,DME,0.9920634920634921,1.0,0.9960159362549801
+2D-CNN,spectrogram,narrowband,0.9960159362549801,1.0,0.998003992015968
+2D-CNN,spectrogram,no jamming,1.0,1.0,1.0
+2D-CNN,spectrogram,single AM,0.9879032258064516,0.98,0.9839357429718876
+2D-CNN,spectrogram,single FM,0.9879518072289156,0.984,0.9859719438877755
+2D-CNN,spectrogram,single chirp,1.0,1.0,1.0
